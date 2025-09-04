@@ -1,0 +1,23 @@
+<%-include('../cabecalho.ejs')%>
+<h1>Editar Emprestimo</h1>
+<div>
+<a href="/emprestimo/lst">Listar</a>
+</div>
+<div>
+    <form  method="post">
+       
+        <input type="hidden" name="id" 
+        value="<%=Emprestimo.id%>"><br>
+        <label>Nome:</label>
+        <input type="text" name="nome" 
+        value="<%=Emprestimo.nome%>"><br>
+         <label>Matrícula:</label>
+        <input type="text" name="matricula"
+        value="<%=Emprestimo.matricula%>"
+        ><br>
+        <button type="submit">Cadastrar</button>
+        
+    </form>
+</div>
+
+<%-include('../rodape.ejs')%>

@@ -1,0 +1,26 @@
+<%-include('../cabecalho.ejs')%>
+    <h1>Categoria</h1>
+    <div>
+        <form action="
+        " method="post">
+        <input type="text" name="filtro"
+         id="" placeholder="Digite a categoria">
+         <button type="submit">Pesquisar</button>
+    </form>
+    </div>
+    <a href="/categoria/add">+ Categoria</a>
+    <table>
+        <tr>
+            <td>Nome</td>
+            <td>Ações</td>
+        </tr>
+      
+        <%for (const {id, nome} of Categoria) {%>
+        <tr>
+            <td><%=nome%></td>
+            <td><a href="/categoria/edt/<%=id%>">Editar</a>
+            <a href="/categoria/del/<%=id%>">Excluir</a></td>
+        </tr>
+        <%}%>
+    </table>
+ <%-include('../rodape.ejs')%> 
